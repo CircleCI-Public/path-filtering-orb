@@ -11,6 +11,8 @@ declare CONFIG_FILE
 declare PARAM_NAME
 declare PARAM_VALUE
 
+export GIT_ADVICE=0
+
 filtered_config_list_file="/tmp/filtered-config-list"
 files_changed_file="/tmp/files-changed-list"
 git checkout "$BASE_REVISION"
